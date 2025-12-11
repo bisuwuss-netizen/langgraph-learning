@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-community
+openai # 或 anthropic, cohere 等，取决于您偏好的模型
+pydantic # 用于数据模型和工具定义
+python-dotenv # 用于安全加载 .env 文件
+# VectorDB / RAG 相关的可选依赖 (用于 04_projects/rag_agent)
+chromadb
+tiktoken # 用于 Tokenization，与您的学习策略契合
